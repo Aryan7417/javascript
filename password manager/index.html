@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password manager</title>
+    <link rel="stylesheet" href="/style.css"/>
+ </head>
+<body>
+    <nav>
+        <ul>
+            <li>HOME</li>
+            <li>CONTACT</li>
+            <li>ABOUT</li> 
+        </ul>
+    </nav>
+    <div class="passsword-cointaner">
+        <h1>Password Manager</h1>
+
+
+        <p>Creating a password manager is an effective way to securely store and manage passwords in one centralized place. It helps users generate strong, unique passwords for different accounts, reducing the risk of reuse and security breaches. By encrypting stored credentials and protecting access with a master password or biometric authentication, a password manager ensures that sensitive information remains private and safe. Additionally, it improves convenience by allowing quick and secure login without the need to remember multiple complex passwords, making both security and usability better for everyday digital use.</p>
+        <h2>Your Password</h2>
+        
+        <table>
+           <tr>
+                <th>website</th>
+                <th>username</th>
+                <th>password</th>
+                <th>delete</th>
+            </tr>
+          
+          
+        </table>
+
+
+        <form action="submit.php" method="post">
+            
+             <label for="website">website</label><br>
+              <input type="website" id="website" name="website" required><br><br>
+
+    <!-- Email -->
+              <label for="email">Email:</label><br>
+              <input type="email" id="email" name="email" required><br><br>
+
+    <!-- Password -->
+               <label for="password">Password:</label><br>
+               <input type="password" id="password" name="password"><br><br>
+    <!-- Submit -->
+               <button class="btn" type="submits" >Submit</button>
+
+    </div>
+    <script src="/script.js"></script>
+
+
+    
+</body>
+</html>

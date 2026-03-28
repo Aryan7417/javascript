@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding:0;
+
+}
+body{
+     background-image: url(/test/bg.jpeg); 
+     background-size: cover; 
+    overflow: hidden;
+    height: 100vh;
+
+}
+.taskbar{
+    position:absolute;
+    bottom: -21px;
+    display: flex;
+    width: 100%;
+    background: rgb(255, 255, 255);
+    justify-content: center;
+    z-index: 1110;
+
+}
+
+.startmenu{
+    position: absolute;
+    bottom: -666px;
+    width: 100%;
+    text-align: center;
+    transition: all 0.3s ease-in;
+}
+.startmenu img{
+
+border-radius: 23px;
+}
+
+.right{
+    position: absolute;
+    justify-content:flex-end;
+    right: 0;
+    margin: 6px;
+}
+
+
+
+

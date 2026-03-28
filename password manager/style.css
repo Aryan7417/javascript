@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+  font-style: normal;
+}
+nav{
+    background-color: rgb(179, 110, 110);
+    height: 25px;
+    display: flex;
+    padding: 12px 3px;
+    justify-content:last baseline;
+
+
+}
+ul{
+    display: flex;
+    align-items: center;
+}
+ul li{
+    list-style: none;
+    margin: 0px 23px;
+}
+table ,td, tr{
+    border-collapse: collapse;
+    border: 2px solid black ;
+    padding: 5px 13px;
+}
+table,th{
+    margin:10px;
+    padding: 10px;
+}
+
+.passsword-cointaner{
+    max-width: 80vw;
+    margin: 23px auto;
+}
+
+h1 ,h2, h3{
+    margin: 23px;
+}
+button{
+     
+    background-color: black;
+    padding: 9px 17px;
+    color: white;
+    font-weight: 900;
+    border: 3px solid gray;
+    cursor: pointer;
+}

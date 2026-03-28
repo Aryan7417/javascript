@@ -1,0 +1,60 @@
+body{
+    background-image:radial-gradient(purple, pink , rgb(206, 152, 161));
+    padding: 0px; 
+}
+#clockCointainer{
+    position: relative;
+    height: 41vw;
+    width: 40vw;
+    background:url(/clock1.png) no-repeat;
+    background-size: 100%;
+    margin: auto;
+    
+
+}
+
+#hour, #minute, #second{
+    position:absolute;
+    background-color: rgb(0, 0, 0);
+    border-radius: 10px;
+        transform-origin: bottom;
+
+}
+
+
+
+#hour {
+    left:48.9%;
+    width: 1%;
+    height: 26%;
+    top: 22%;
+    opacity: 0.8;
+
+
+
+}
+
+#minute{
+   left: 49%;
+    width: 1%;
+    height: 36%;
+    top: 15%;
+    opacity: 0.8;
+
+
+
+
+
+
+
+
+}
+#second{
+    left: 49%;
+    width: 1%;
+    height: 43%;
+    top: 9%;
+    opacity: 0.8;
+}
+
+
